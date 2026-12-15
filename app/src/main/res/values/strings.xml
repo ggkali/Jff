@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">DevMartZone</string>
+
+    <!-- Navigation & Header -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_cart">Keranjang</string>
+    <string name="nav_game">Game</string>
+    <string name="nav_info">Info</string>
+    <string name="cd_toggle_theme">Ganti mode gelap atau terang</string>
+    <string name="cd_search">Cari produk</string>
+    <string name="cd_open_menu">Buka menu</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_logo">DevMartZone Beranda</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Cari nama atau deskripsi produk…</string>
+    <string name="search_reset">Reset</string>
+    <string name="empty_products">Tidak ada produk yang cocok.</string>
+
+    <!-- Pagination -->
+    <string name="pagination_next">Berikutnya</string>
+
+    <!-- Drawer Menu -->
+    <string name="menu_title">Menu</string>
+    <string name="menu_categories">Kategori Produk</string>
+    <string name="menu_theme">Ganti Tema</string>
+    <string name="menu_theme_sub">Gelap / Terang</string>
+    <string name="menu_whatsapp">Hubungi WhatsApp</string>
+    <string name="menu_whatsapp_sub">Chat langsung dengan admin</string>
+
+    <!-- Product Detail -->
+    <string name="detail_section_desc">Deskripsi Produk</string>
+    <string name="detail_add_to_cart">Tambah ke Keranjang</string>
+    <string name="detail_added_to_cart">Ditambahkan!</string>
+    <string name="detail_buy_whatsapp">Hubungi WhatsApp</string>
+
+    <!-- Cart -->
+    <string name="cart_title">Keranjang Belanja</string>
+    <string name="cart_back">Kembali</string>
+    <string name="cart_empty">Keranjang masih kosong.</string>
+    <string name="cart_empty_hint">Tambahkan produk favoritmu dari halaman Beranda.</string>
+    <string name="cart_remove">Hapus</string>
+    <string name="cart_total_label">Total Belanja</string>
+    <string name="cart_checkout">Hubungi WhatsApp</string>
+    <string name="cd_qty_decrease">Kurangi jumlah</string>
+    <string name="cd_qty_increase">Tambah jumlah</string>
+
+    <!-- Game -->
+    <string name="game_section_title">Portal Game Gratis</string>
+    <string name="game_open_hint">Ketuk kartu untuk bermain di browser</string>
+
+    <!-- Info -->
+    <string name="info_disclaimer_title">DISCLAIMER</string>
+    <string name="info_disclaimer_body">Seluruh transaksi resmi hanya dilakukan melalui kontak dan kanal resmi yang tertera di halaman ini. Kami tidak bertanggung jawab atas kerugian akibat transaksi di luar jalur resmi atau mengatasnamakan pihak kami. Pastikan selalu mengecek detail pesanan dan nominal sebelum melakukan pembayaran.</string>
+    <string name="info_download_apk">DOWNLOAD APK</string>
+    <string name="info_apk_dialog_title">Aplikasi DevMartZone</string>
+    <string name="info_apk_dialog_body">Anda sedang menggunakan aplikasi resmi DevMartZone Android (v1.0). Anda dapat membagikan informasi aplikasi ini kepada teman.</string>
+    <string name="info_apk_share">Bagikan Aplikasi</string>
+    <string name="info_apk_close">Tutup</string>
+    <string name="cd_whatsapp">WhatsApp</string>
+    <string name="cd_instagram">Instagram</string>
+    <string name="cd_tiktok">TikTok</string>
+</resources>

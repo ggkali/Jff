@@ -1,0 +1,6 @@
+{
+  "name": "DevMartZone",
+  "description": "Katalog produk digital, e-book, keranjang belanja, dan portal game DevMartZone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
